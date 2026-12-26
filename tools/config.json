@@ -1,0 +1,33 @@
+{
+ "n": 4508,
+ "name": "Checkers & Classic Boards Guide",
+ "function": "Interactive checkers & classic boards guide with educational guidance, myths and truths and FAQs",
+ "palette": "#ff7b72",
+ "layout": "stack",
+ "port": 45080,
+ "defaults": [
+  14.0,
+  3.5,
+  1.0,
+  7.0
+ ],
+ "result": [
+  10.5,
+  1.5,
+  10.5,
+  25.0
+ ],
+ "inputs": [
+  "Topics to learn (classic board matches)",
+  "Topics already covered",
+  "Topics per week",
+  "Weeks of study"
+ ],
+ "outputs": [
+  "Topics left",
+  "Needed per week",
+  "Projected covered",
+  "Progress so far (%)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><rect x=\"24\" y=\"24\" width=\"72\" height=\"72\" rx=\"8\" fill=\"none\" stroke=\"#ff7b72\" stroke-width=\"6\"/><rect x=\"24\" y=\"24\" width=\"36\" height=\"36\" fill=\"#ff7b72\" opacity=\".55\"/><rect x=\"60\" y=\"60\" width=\"36\" height=\"36\" fill=\"#ff7b72\" opacity=\".55\"/><circle cx=\"42\" cy=\"78\" r=\"10\" fill=\"#ff7b72\"/><circle cx=\"78\" cy=\"42\" r=\"10\" fill=\"none\" stroke=\"#ff7b72\" stroke-width=\"6\"/></svg>"
+}
